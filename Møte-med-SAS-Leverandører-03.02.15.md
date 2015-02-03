@@ -1,1 +1,1 @@
-Presentasjon til møtet finnes [her] (Material/Presentations/Integrasjon med SAS - Nye PAS_030215.pdf)
+Presentasjon til møtet finnes [her] (https://github.com/Utdanningsdirektoratet/PAS2-Public/blob/master/Material/Presentations/Integrasjon%20med%20SAS%20-%20Nye%20PAS_030215.pdf)
