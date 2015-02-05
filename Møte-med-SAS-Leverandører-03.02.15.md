@@ -1,1 +1,5 @@
-Presentasjon til møtet finnes [her] (https://github.com/Utdanningsdirektoratet/PAS2-Public/blob/master/Material/Presentations/Integrasjon%20med%20SAS%20-%20Nye%20PAS_030215.pdf)
+Initielt møte med SAS leverandører der alle leverandørene var representert med minst èn person.
+
+Målet med møtet var å videreformidle tidsplan for PAS2, integrasjonsprinsipper og sikkerhetsmekanisme.
+
+Presentasjon fra møtet finnes [her] (http://1drv.ms/1zTKYAI)
