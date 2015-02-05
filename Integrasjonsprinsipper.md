@@ -1,4 +1,3 @@
-## Integrasjonsprinsipper
 ### HTTP-basert API
 - Ressursbasert
 - Maskin-til-maskin kommunikasjon
