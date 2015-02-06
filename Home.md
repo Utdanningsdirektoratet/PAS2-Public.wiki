@@ -1,4 +1,4 @@
 Her vil du finne informasjon relatert til integrasjon mot PAS2.
 Bruk menyen til venstre for å navigere i de forskjellige delene av Wiki'en.<br/>
 <br/>
-Ofte stilte spørsmål vil bli besvart så lenge de legges inn som issues
+Ofte stilte spørsmål vil bli besvart under issues. Det finnes [her] (https://github.com/Utdanningsdirektoratet/PAS2-Public/issues?q=is%3Aquestion+is%3Aissue)
