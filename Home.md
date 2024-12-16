@@ -7,7 +7,7 @@ Ofte stilte spørsmål vil bli besvart under issues. Det finnes [her](https://gi
 
 Du kan lese mer om OpenID [her](https://openid.net/developers/how-connect-works/)  
 [Her](https://learn.microsoft.com/en-us/aspnet/core/security/authentication/configure-oidc-web-authentication) kan du lære mer om implementering i C#
-og implementering i Java kan du lese mer om [her PS! finn en bra lenke!!](https://java.com/openid).
+og for Java [her PS! finn en bra lenke!!](https://java.com/openid).
 
 OpenID Connect (OIDC) er en standard protokoll for autentisering som bygger på OAuth 2.0. Den gir en enkel og sikker måte å autentisere brukere ved hjelp av en Identity Provider (IdP) som kan være Azure AD, Google, eller andre OIDC-kompatible tjenester. Denne protokollen er ofte brukt i moderne applikasjoner for å gi Single Sign-On (SSO) og bedre sikkerhet.
 
