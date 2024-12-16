@@ -1,6 +1,7 @@
 ## Autentisering med OpenID Connect
 
 Du kan lese mer om OpenID [her](https://openid.net/developers/how-connect-works/)  
+
 [Her](https://learn.microsoft.com/en-us/aspnet/core/security/authentication/configure-oidc-web-authentication) kan du lære mer om implementering i C#
 og for Java [her PS! finn en bra lenke!!](https://java.com/openid).
 
