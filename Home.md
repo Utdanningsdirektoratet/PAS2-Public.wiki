@@ -5,6 +5,8 @@ Ofte stilte spørsmål vil bli besvart under issues. Det finnes [her](https://gi
 
 ## Autentisering med OpenID Connect
 
+Du kan lese mer om OpenID [her](https://openid.net/developers/how-connect-works/)  
+
 OpenID Connect (OIDC) er en standard protokoll for autentisering som bygger på OAuth 2.0. Den gir en enkel og sikker måte å autentisere brukere ved hjelp av en Identity Provider (IdP) som kan være Azure AD, Google, eller andre OIDC-kompatible tjenester. Denne protokollen er ofte brukt i moderne applikasjoner for å gi Single Sign-On (SSO) og bedre sikkerhet.
 
 ### Hvordan fungerer OpenID Connect?
